@@ -1,0 +1,9 @@
+fruits=["Blueberry","Rasberry","Strawberry","Watermelon","Orange"]
+print(fruits)
+fruits.append("Mango")
+print(fruits)
+print(fruits[4])
+print(fruits[1:4])
+print(fruits[::-1])
+fruits.sort()
+print(fruits)
